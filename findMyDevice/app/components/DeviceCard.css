@@ -1,0 +1,174 @@
+
+.device-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280; /* gray-500 */
+  font-size: 1.125rem;
+}
+
+.device-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  width: 380px;
+}
+
+
+.device-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.device-image {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.device-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.device-name {
+  font-weight: 600;
+  color: #1f2937; /* gray-800 */
+  margin-bottom: 2px;
+}
+
+.device-last-seen {
+  font-size: 0.875rem;
+  color: #6b7280; /* gray-500 */
+  margin-bottom: 2px;
+}
+
+
+.device-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-weight: 500;
+}
+
+
+.action-btn.blue {
+  color: #2563eb; /* blue-600 */
+}
+
+.action-btn.blue:hover {
+  color: #1e40af; /* blue-800 */
+}
+
+.action-btn.gray {
+  color: #374151; /* gray-700 */
+}
+
+.action-btn.gray:hover {
+  color: #111827; /* gray-900 */
+}
+
+.action-btn.red {
+  color: #dc2626; /* red-600 */
+}
+
+.action-btn.red:hover {
+  color: #991b1b; /* red-800 */
+}
+
+
+.confirm-overlay {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent dark background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50; /* make sure it’s above everything else */
+}
+
+
+.confirm-box {
+  background-color: #ffffff;
+  color: #222;
+  padding: 24px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  .confirm-box {
+    background-color: #1e1e1e;
+    color: #f2f2f2;
+  }
+}
+
+.confirm-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.confirm-text {
+  color: #555;
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-cancel {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background-color: #f1f1f1;
+}
+
+
+.btn-confirm {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #ef4444; /* red */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-confirm:hover {
+  background-color: #dc2626;
+}

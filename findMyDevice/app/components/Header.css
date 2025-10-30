@@ -1,0 +1,88 @@
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #e5e7eb; /* gray-200 */
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151; 
+}
+
+.subtitle {
+  color: #6b7280; 
+  font-weight: 400;
+}
+
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #374151; 
+}
+
+
+.btn-lock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-lock:hover {
+  color: #2563eb; 
+}
+
+.btn-help {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+  color: #374151;
+}
+
+.btn-help:hover {
+  color: #2563eb; 
+}
+
+.btn-user {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background-color: #e5e7eb; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-user:hover {
+  background-color: #d1d5db; 
+}
